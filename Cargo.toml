@@ -1,0 +1,17 @@
+[package]
+name = "rusmorph-bindings"
+version = "0.1.1"
+edition = "2024"
+rust-version = "1.88"
+publish = false
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+rusmorph = "0.1.1"
+serde_json = "1"
+
+[profile.release]
+strip = "symbols"
